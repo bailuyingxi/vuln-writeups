@@ -1,0 +1,6 @@
+# Typora temp files
+*.assets/
+
+# OS
+.DS_Store
+Thumbs.db
