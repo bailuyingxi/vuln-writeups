@@ -78,6 +78,8 @@ sqlmap 成功识别注入点并跑出数据库，确认漏洞存在。
 
 ![sqlmap 注入验证](images/01-sqli-sqlmap.png)
 
+![sqlmap 权限与数据库](images/01-sqli-sqlmap-result.png)
+
 ![百万级数据泄露](images/01-sqli-data-leak.png)
 
 ---
